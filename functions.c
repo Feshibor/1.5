@@ -22,7 +22,7 @@ void iflag(FILE *in, FILE *out) {
         }
     }
     if (count > 0) {
-        fprintf(out, "%d\n", count);
+        fprintf(out, "%d", count);
     }
 }
 
@@ -39,7 +39,7 @@ void sflag(FILE *in, FILE *out) {
         }
     }
     if (count > 0) {
-        fprintf(out, "%d\n", count);
+        fprintf(out, "%d", count);
     }
 }
 
